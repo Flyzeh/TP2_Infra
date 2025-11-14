@@ -1,0 +1,23 @@
+# OpenTofu / Terraform
+.tofu/
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+
+# LocalStack
+.localstack/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# OS spécifiques
+.DS_Store
+Thumbs.db
+
+# IDE / éditeurs
+.vscode/
+.idea/
+*.iml
